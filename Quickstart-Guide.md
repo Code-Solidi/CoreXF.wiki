@@ -60,7 +60,7 @@ An application or library in which only such a class is defined despite being an
 - [implementation of an interface known to both the host and the extension](https://github.com/achristov/CoreXF/wiki/Interface-implementation),
 - [one or more controllers with their models and views](https://github.com/achristov/CoreXF/wiki/MVC-application-as-an-extension),
 - [one or more view components (`ViewComponent`) with their models and views](https://github.com/achristov/CoreXF/wiki/Exporting-ViewComponents),
-- [one or more tag helpers (`TagHelper`)](/Extending-with-TagHelpers).
+- [one or more tag helpers (`TagHelper`)](https://github.com/achristov/CoreXF/wiki/Extending-with-TagHelpers).
  
 ## Making extensions available to host application
 
