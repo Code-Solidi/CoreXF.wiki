@@ -1,1 +1,26 @@
 Welcome to the CoreXF wiki!
+
+This is version 1.0.0 of the CoreXF framework. The main goal of the framework is to help modularizing existing ASP.NET Core 2.x applications as well as to assist in building new ones as extensible software pieces.
+
+These are the main topics which, hopefully, will help in determining if it suits ones needs, how to get started with the framework, using it the best way, requesting new features, and reporting bugs.
+
+# Contents
+[Quickstart Guide](/Quickstart-Guide)
+- [Interface implementation](/Interface-implementation)
+- [MVC application as an extension](/MVC-application-as-an-extension)
+- [Exporting ViewComponents](/Exporting-ViewComponents)
+- [Extending with TagHelpers](/Extending-with-TagHelpers)
+
+[Demo Projects](/Demo-Projects)
+
+[Architecture Overview](/Architecture-Overview) (yet to come)
+
+[Advanced Topics]() (yet to come)
+
+[Roadmap]() (yet to come)
+
+[Feedback]() (yet to come)
+
+_Any comments, bug reports, feature requests should be directed to_ achristov@hotmail.com.
+
+
