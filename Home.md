@@ -11,7 +11,7 @@ These are the main topics which, hopefully, will help in determining if it suits
 - [Exporting ViewComponents](https://github.com/achristov/CoreXF/wiki/Exporting-ViewComponents)
 - [Extending with TagHelpers](https://github.com/achristov/CoreXF/wiki/Extending-with-TagHelpers)
 
-[Demo Projects](/Demo-Projects)
+[Demo Projects](https://github.com/achristov/CoreXF/wiki/Demo-Projects)
 
 [Architecture Overview](/Architecture-Overview) (yet to come)
 
