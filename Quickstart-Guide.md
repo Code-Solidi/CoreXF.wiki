@@ -34,7 +34,9 @@ Extensions come in two main forms:
 - plain .NET Core libraries (.DLL), and
 - ASP.NET Core MVC applications.
 
-What makes such projects extensions is a class either inheriting from `ExtensionBase`, or implementing the `IExtension` interface. Here they are:
+What makes such projects extensions is a class either inheriting from `ExtensionBase`, or implementing the `IExtension` interface. 
+
+Take a look at he interface:
 
 ```
 public interface IExtension
@@ -46,7 +48,9 @@ public interface IExtension
     string Authors { get; }
 }
 ```
-and    
+
+and it's simplest possible implementation:
+   
 ```
 public class ExtensionBase : IExtension
 {
