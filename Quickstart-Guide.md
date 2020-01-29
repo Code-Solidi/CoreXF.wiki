@@ -11,6 +11,13 @@ services.AddMvc()
     .SetCompatibilityVersion(SetCompatibilityVersionCompatibilityVersion.Version_2_1)
     .AddCoreXF(services, this.Configuration);
 ```
+For .net core v3.1 the following should be used:
+
+`
+services.AddControllersWithViews().AddCoreXF(services, this.Configuration);
+`
+
+In general, any of the extensions that can be used to configure `IServiceCollection` and that returns `IMvcBuilder` would do.
 
 CoreXF must also be "used" the same way:
 
