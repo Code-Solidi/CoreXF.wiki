@@ -32,7 +32,8 @@ Please, note that it has to be called just before the call to `UseMvc()`.
 
 Extensions come in two main forms:
 - plain .NET Core libraries (.DLL), and
-- .NET Core MVC applications.
+- ASP.NET Core MVC applications.
+
 What makes such projects extensions is a class either inheriting from `ExtensionBase`, or implementing the `IExtension` interface. Here they are:
 
 ```
