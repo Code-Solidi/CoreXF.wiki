@@ -58,7 +58,7 @@ public class ExtensionBase : IExtension
 ```
 An application or library in which only such a class is defined despite being an extension is still of no use &ndash; it has to export some functionality. This functionality may be classified as:
 - [implementation of an interface known to both the host and the extension](https://github.com/achristov/CoreXF/wiki/Interface-implementation),
-- [one or more controllers with their models and views](/MVC-application-as-an-extension),
+- [one or more controllers with their models and views](https://github.com/achristov/CoreXF/wiki/MVC-application-as-an-extension),
 - [one or more view components (`ViewComponent`) with their models and views](/Exporting-ViewComponents),
 - [one or more tag helpers (`TagHelper`)](/Extending-with-TagHelpers).
  
