@@ -9,7 +9,7 @@ These are the main topics which, hopefully, will help in determining if it suits
 - [Interface implementation](https://github.com/achristov/CoreXF/wiki/Interface-implementation)
 - [MVC application as an extension](https://github.com/achristov/CoreXF/wiki/MVC-application-as-an-extension)
 - [Exporting ViewComponents](https://github.com/achristov/CoreXF/wiki/Exporting-ViewComponents)
-- [Extending with TagHelpers](/Extending-with-TagHelpers)
+- [Extending with TagHelpers](https://github.com/achristov/CoreXF/wiki/Extending-with-TagHelpers)
 
 [Demo Projects](/Demo-Projects)
 
