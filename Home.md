@@ -17,7 +17,7 @@ These are the main topics which, hopefully, will help in determining if it suits
 
 [Advanced Topics](https://github.com/achristov/CoreXF/wiki/Advanced-Topics) (yet to come)
 
-[Roadmap](https://github.com/achristov/CoreXF/wiki/Roadmap) (yet to come)
+[Roadmap](https://github.com/achristov/CoreXF/wiki/Roadmap) (incomplete, expected to change)
 
 [Feedback](https://github.com/achristov/CoreXF/wiki/Feedback) (yet to come)
 
