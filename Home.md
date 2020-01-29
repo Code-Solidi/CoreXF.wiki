@@ -6,7 +6,7 @@ These are the main topics which, hopefully, will help in determining if it suits
 
 # Contents
 [Quickstart Guide](https://github.com/achristov/CoreXF/wiki/Quickstart-Guide)
-- [Interface implementation](/Interface-implementation)
+- [Interface implementation](https://github.com/achristov/CoreXF/wiki/Interface-implementation)
 - [MVC application as an extension](/MVC-application-as-an-extension)
 - [Exporting ViewComponents](/Exporting-ViewComponents)
 - [Extending with TagHelpers](/Extending-with-TagHelpers)
