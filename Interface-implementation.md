@@ -1,5 +1,3 @@
-## Interface implementation
-
 We'll do it the simplest possible way &ndash; the interface would be the well-known `IExtension` and we'll inherit from `ExtensionBase` redefining the `Name`:
 
 
