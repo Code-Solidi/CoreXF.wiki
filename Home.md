@@ -5,6 +5,7 @@ This is version 1.0.0 of the CoreXF framework. The main goal of the framework is
 These are the main topics which, hopefully, will help in determining if it suits ones needs, how to get started with the framework, using it the best way, requesting new features, and reporting bugs.
 
 # Contents
+[Quickstart Guide](https://github.com/achristov/CoreXF/wiki/Quickstart-Guide)
 [Quickstart Guide](/Quickstart-Guide)
 - [Interface implementation](/Interface-implementation)
 - [MVC application as an extension](/MVC-application-as-an-extension)
