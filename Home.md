@@ -1,6 +1,6 @@
 Welcome to the CoreXF wiki!
 
-This is version 1.0.0 of the CoreXF framework. The main goal of the framework is to help modularizing existing ASP.NET Core 2.x applications as well as to assist in building new ones as extensible software pieces.
+This is version 1.0.0 of the CoreXF framework. The main goal of the framework is to help modularizing existing ASP.NET Core 2.x (or higher) applications as well as to assist in building new ones as extensible software pieces.
 
 These are the main topics which, hopefully, will help in determining if it suits ones needs, how to get started with the framework, using it the best way, requesting new features, and reporting bugs.
 
