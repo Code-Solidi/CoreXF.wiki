@@ -1,1 +1,1 @@
-_(yet to come)_
+[Shareable DI container created in the host application]()
