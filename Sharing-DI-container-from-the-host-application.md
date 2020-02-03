@@ -9,3 +9,7 @@ To be more concrete, let the service provide a Date and Time retrieved from the 
     DateTime Get();
 }`
 
+In order to make this definition available to all interested parties it has to be in a class library which is itself an extension. Therefore, there must be a class in the library which implements `IExtension`.
+
+This is it when it comes to defining a service.
+
