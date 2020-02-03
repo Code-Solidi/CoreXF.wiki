@@ -15,7 +15,7 @@ These are the main topics which, hopefully, will help in determining if it suits
 
 [Architecture Overview](https://github.com/achristov/CoreXF/wiki/Architecture-Overview) (yet to come)
 
-[Advanced Topics](https://github.com/achristov/CoreXF/wiki/Advanced-Topics) (yet to come)
+[Advanced Topics](https://github.com/achristov/CoreXF/wiki/Advanced-Topics) (incomplete, expected to change)
 
 [Roadmap](https://github.com/achristov/CoreXF/wiki/Roadmap) (incomplete, expected to change)
 
