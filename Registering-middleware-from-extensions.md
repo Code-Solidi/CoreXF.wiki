@@ -23,7 +23,7 @@ All the registrations happen with the replacement. The replacement gives access 
 
 At the end all registrations, bot defined in the Configure method as well as those registered in extensions are put back in the original builder thus forming a modified request/response pipeline.
 
-In order this to happen the next call ends up the `Configure` method:
+In order this to happen the next call should end up the `Configure` method:
 
         // Configure body ends here 
         app.Populate(original.UseCoreXF());
