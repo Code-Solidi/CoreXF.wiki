@@ -14,7 +14,7 @@ services.AddControllersWithViews().AddCoreXF(services, this.Configuration);
 
 In general, any of the extensions that can be used to configure `IServiceCollection` and that returns `IMvcBuilder` would do.
 
-For "using" CoreXF see [Middleware](https://github.com/achristov/CoreXF/wiki/Registering-middleware-from-extensions).
+For "using" CoreXF see [Registering middleware from extensions](https://github.com/achristov/CoreXF/wiki/Registering-middleware-from-extensions).
 
 Please, note that it has to be called just before the call to `UseMvc()`.
 
