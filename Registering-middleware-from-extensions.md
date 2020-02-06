@@ -57,7 +57,7 @@ The second one, however is something new, a sample code illustrates how the meth
             xp.UseMiddleware<LoggerMiddleware>();
         }
 
-Here, using shim-1 means that the mioddleware registrations done here are "injected" between the two registrations in the `Host`'s `Startup.Configure()` method.
+Here, using "shim-1" means that the middleware registrations are "injected" between the two registrations in the `Host`'s `Startup.Configure()` method.
 
 This ends up the explanations how a middleware is registered from within an extension.
 
