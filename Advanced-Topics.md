@@ -2,4 +2,4 @@ Some of the topics in this section are not required in a simple extensions scena
 
 [Shareable DI container created in the host application](https://github.com/achristov/CoreXF/wiki/Sharing-DI-container-from-the-host-application)
 
-[Registering middleware from extensions]()
+[Registering middleware from extensions](https://github.com/achristov/CoreXF/wiki/Registering-middleware-from-extensions)
