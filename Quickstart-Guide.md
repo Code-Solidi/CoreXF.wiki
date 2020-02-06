@@ -36,6 +36,8 @@ public interface IExtension
     string Url { get; }
     string Version { get; }
     string Authors { get; }
+    void ConfigureServices(IServiceCollection services, IConfiguration configuration);
+    void ConfigureMiddleware(IExtensionsApplicationBuilder app);
 }
 ```
 
@@ -49,6 +51,13 @@ public class ExtensionBase : IExtension
     public virtual string Url => "www.codesolidi.com";
     public virtual string Version => "1.0.0";
     public virtual string Authors => "Code Solidi Ltd.";
+    public virtual void ConfigureServices(IServiceCollection services, IConfiguration configuration) 
+    {
+        // source code omitted for brevity
+    }
+    public virtual void ConfigureMiddleware(IExtensionsApplicationBuilder app)
+    {
+    }
 }
 ```
 An application or library in which only such a class is defined despite being an extension is still of no use &ndash; it has to export some functionality. This functionality may be classified as:
