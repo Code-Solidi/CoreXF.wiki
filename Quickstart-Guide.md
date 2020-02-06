@@ -4,14 +4,9 @@ Two things are necessary to explore the functionality of CoreXF: a host applicat
 
 ## CoreXF host application
 
-A .NET Core MVC application can easily be turned into a CoreXF host provided it references CoreXF.Framework package. Few changes have to be made to the Startup class. The framework has to be added to the existing services like this:
+A .NET Core MVC application can easily be turned into a CoreXF host provided it references CoreXF.Framework package. Few changes have to be made to the Startup class. 
 
-```
-services.AddMvc()
-    .SetCompatibilityVersion(SetCompatibilityVersionCompatibilityVersion.Version_2_1)
-    .AddCoreXF(services, this.Configuration);
-```
-For .net core v3.1 the following should be used:
+The framework has to be added to the existing services like this:
 
 `
 services.AddControllersWithViews().AddCoreXF(services, this.Configuration);
@@ -19,12 +14,7 @@ services.AddControllersWithViews().AddCoreXF(services, this.Configuration);
 
 In general, any of the extensions that can be used to configure `IServiceCollection` and that returns `IMvcBuilder` would do.
 
-CoreXF must also be "used" the same way:
-
-```
-app.UseCoreXF();
-app.UseMvc(routes =>...
-```
+For "using" CoreXF see Middleware 
 
 Please, note that it has to be called just before the call to `UseMvc()`.
 
