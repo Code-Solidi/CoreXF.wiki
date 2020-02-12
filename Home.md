@@ -25,7 +25,7 @@ These are the main topics which, hopefully, will help in determining if it suits
 
 **NuGet Packages**
 
-Both [CoreXF.Abstractions](https://www.nuget.org/packages/CoreXF.Abstractions) and [CoreXF.Framework](https://www.nuget.org/packages/CoreXF.Framework/) are published in nuget.org. Copy/Paste the commands below:
+Both [CoreXF.Abstractions](https://www.nuget.org/packages/CoreXF.Abstractions) and [CoreXF.Framework](https://www.nuget.org/packages/CoreXF.Framework/) are published in nuget.org. To install any of the packages, please use the commands below:
 
 `Install-Package CoreXF.Abstractions -Version 1.1.0`
 
