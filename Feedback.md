@@ -1,1 +1,1 @@
-_(yet to come)_
+_Any comments, bug reports, feature requests should be directed to_ achristov@hotmail.com.
