@@ -19,7 +19,7 @@ These are the main topics which, hopefully, will help in determining if it suits
 
 [Roadmap](https://github.com/achristov/CoreXF/wiki/Roadmap) (incomplete, expected to change)
 
-[Feedback](https://github.com/achristov/CoreXF/wiki/Feedback) (yet to come)
+[Feedback](https://github.com/achristov/CoreXF/wiki/Feedback) 
 
 [Known limitations](https://github.com/achristov/CoreXF/wiki/Known-limitations)
 
