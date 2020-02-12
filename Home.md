@@ -22,6 +22,5 @@ These are the main topics which, hopefully, will help in determining if it suits
 [Feedback](https://github.com/achristov/CoreXF/wiki/Feedback) (yet to come)
 
 [Known limitations](https://github.com/achristov/CoreXF/wiki/Known-limitations)
-_Any comments, bug reports, feature requests should be directed to_ achristov@hotmail.com.
 
 
